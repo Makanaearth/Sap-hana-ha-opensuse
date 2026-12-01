@@ -1,0 +1,15 @@
+[Unit]
+Description=Detener SAP HANA limpiamente al apagar
+DefaultDependencies=no
+Before=shutdown.target reboot.target halt.target
+Requires=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/true
+ExecStop=/usr/local/bin/stop_hana.sh
+RemainAfterExit=yes
+TimeoutStopSec=300
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+# Never commit these
+*.log
+*.tgz
+*.iso
+*.vmdk
+*.qcow2
+HANA_EXPRESS_20/
+.env
